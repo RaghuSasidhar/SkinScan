@@ -1,0 +1,15 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ML models and pickles (too large / contain local absolute paths)
+*.pkl
+
+# Dataset folders
+archive*/
+melanoma_cancer_dataset/
